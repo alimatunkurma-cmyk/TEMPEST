@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.7" }
-      - run: unzip -o TEMPEST-MOUSE-PRO-v4.zip -d src
+      - run: unzip -o TEMPEST-MOUSE-PRO-v5.zip -d src
       - run: gradle -p src assembleDebug
       - uses: actions/upload-artifact@v4
         with:
